@@ -58,15 +58,15 @@ export default function LandingPage() {
       description="Celebrate Eid with an unforgettable transformation. BJ Saloon Lahore offers exquisite bridal, party, and festive makeovers."
       leftCarouselItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg",          imageAlt: "Saloon interior with reception desk"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg?_wi=1",          imageAlt: "Saloon interior with reception desk"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg",          imageAlt: "Saloon interior with styling stations"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg?_wi=1",          imageAlt: "Saloon interior with styling stations"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg",          imageAlt: "Glamorous bridal makeup session"},
+          imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg?_wi=1",          imageAlt: "Glamorous bridal makeup session"},
         {
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-d3rch0wd.jpg",          imageAlt: "Saloon interior with client getting hair styled"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg",          imageAlt: "Beauty professional applying makeup"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg?_wi=1",          imageAlt: "Beauty professional applying makeup"},
       ]}
       rightCarouselItems={[
         {
@@ -157,18 +157,18 @@ export default function LandingPage() {
           title: "Elegant Bridal Makeovers",          description: "Flawless finishes and intricate details for your special day.",          icon: Heart,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg",              imageAlt: "Bridal makeup close-up"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg?_wi=2",              imageAlt: "Bridal makeup close-up"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg",              imageAlt: "Bridal hair styling"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg?_wi=2",              imageAlt: "Bridal hair styling"},
           ]
         },
         {
           title: "Glamorous Party Looks",          description: "Sparkle and shine at every event with our expert party makeup.",          icon: Sparkles,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg",              imageAlt: "Party makeup with glitter"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg?_wi=2",              imageAlt: "Party makeup with glitter"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg",              imageAlt: "Hair updo for party"},
+              imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg?_wi=2",              imageAlt: "Hair updo for party"},
           ]
         },
         {
