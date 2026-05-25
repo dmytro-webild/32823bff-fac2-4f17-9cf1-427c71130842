@@ -73,29 +73,29 @@ export default function LandingPage() {
       description="Celebrate Eid with an unforgettable transformation. BJ Saloon Lahore offers exquisite bridal, party, and festive makeovers."
       leftCarouselItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg?_wi=1",
           imageAlt: "Saloon interior with reception desk",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg?_wi=1",
           imageAlt: "Saloon interior with styling stations",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg?_wi=1",
           imageAlt: "Glamorous bridal makeup session",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-d3rch0wd.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-d3rch0wd.jpg?_wi=1",
           imageAlt: "Saloon interior with client getting hair styled",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg?_wi=1",
           imageAlt: "Beauty professional applying makeup",
         },
       ]}
       rightCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-woman-wearing-sari_23-2149503001.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-woman-wearing-sari_23-2149503001.jpg?_wi=1",
           imageAlt: "Intricate mehndi design on hands",
         },
         {
@@ -181,7 +181,7 @@ export default function LandingPage() {
           id: "bridal-makeup",
           name: "Bridal Makeup",
           price: "Starting from PKR 25,000",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-caucasian-bride-getting-ready_1153-9831.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-caucasian-bride-getting-ready_1153-9831.jpg?_wi=1",
           imageAlt: "Stunning bridal makeup for wedding ceremony",
         },
         {
@@ -249,15 +249,15 @@ export default function LandingPage() {
           icon: Heart,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565302-v3msa4t3.jpg?_wi=2",
               imageAlt: "Bridal makeup close-up",
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-xxgoebba.jpg?_wi=2",
               imageAlt: "Bridal hair styling",
             },
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-d3rch0wd.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-d3rch0wd.jpg?_wi=2",
           imageAlt: "User provided image",
         },
         {
@@ -266,15 +266,15 @@ export default function LandingPage() {
           icon: Sparkles,
           mediaItems: [
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EEjkhEJtA5sHQoF8CfLzo2BHNk/uploaded-1779752565303-llz78flh.jpg?_wi=2",
               imageAlt: "Party makeup with glitter",
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/natural-woman-studio-medium-shot_23-2148398576.jpg?_wi=2",
               imageAlt: "Hair updo for party",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-woman-wearing-sari_23-2149503001.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-young-woman-wearing-sari_23-2149503001.jpg?_wi=2",
           imageAlt: "User provided image",
         },
         {
@@ -291,7 +291,7 @@ export default function LandingPage() {
               imageAlt: "Modern mehndi design",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-caucasian-bride-getting-ready_1153-9831.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-caucasian-bride-getting-ready_1153-9831.jpg?_wi=2",
           imageAlt: "User provided image",
         },
       ]}
